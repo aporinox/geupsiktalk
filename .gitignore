@@ -1,0 +1,10 @@
+# 실행 중 만들어지는 DB와 로그
+database/*.db
+nohup.out
+*.log
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.env
