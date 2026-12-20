@@ -35,7 +35,7 @@
 
 | 경로 | 메시지 |
 |---|---|
-| `register1`, `register2` | 학교 등록 (학교 검색 → 학년·반 선택) |
+| `register1`, `register2` | 학교 등록 (학교 검색 → 학년·반 입력) |
 | `todaysmeal` | 오늘 급식 |
 | `todaysmealdetail` | 날짜별 조식·중식·석식 상세 |
 | `weeksmeal` | 이번주 급식 |
